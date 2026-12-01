@@ -41,7 +41,7 @@ jobs:
           node-version: 24
           # No cache: a release builds from nothing.
           package-manager-cache: false
-      - uses: taiki-e/install-action@f7e5d7c961414b23f5b25b2da9294395d08513ad # v2.87.26
+      - uses: taiki-e/install-action@fe3acb53a98b62c772db35de75ce0e4595e7ca8c # v2.90.8
         with:
           tool: wasm-pack
       - run: scripts/release-web.sh "$VERSION"
@@ -108,7 +108,7 @@ jobs:
         with:
           toolchain: stable
           targets: wasm32-unknown-unknown
-      - uses: taiki-e/install-action@f7e5d7c961414b23f5b25b2da9294395d08513ad # v2.87.26
+      - uses: taiki-e/install-action@fe3acb53a98b62c772db35de75ce0e4595e7ca8c # v2.90.8
         with:
           tool: wasm-pack
       - if: runner.os == 'Linux'
@@ -147,7 +147,7 @@ jobs:
           node-version: 24
           # No cache: a release builds from nothing.
           package-manager-cache: false
-      - uses: actions/setup-java@de7274f081f381c8f8158605e0321c36c376e2e6 # v6.0.1
+      - uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
         with:
           distribution: temurin
           java-version: 17
@@ -155,7 +155,7 @@ jobs:
         with:
           toolchain: stable
           targets: wasm32-unknown-unknown, aarch64-linux-android, armv7-linux-androideabi, i686-linux-android, x86_64-linux-android
-      - uses: taiki-e/install-action@f7e5d7c961414b23f5b25b2da9294395d08513ad # v2.87.26
+      - uses: taiki-e/install-action@fe3acb53a98b62c772db35de75ce0e4595e7ca8c # v2.90.8
         with:
           tool: wasm-pack,cargo-binstall
       # The real binary, not npx: `android init` writes the command it was
@@ -252,7 +252,7 @@ jobs:
           pattern: digest-${{ matrix.target }}-*
           merge-multiple: true
           path: digests
-      - uses: sigstore/cosign-installer@6f9f17788090df1f26f669e9d70d6ae9567deba6 # v4.1.2
+      - uses: sigstore/cosign-installer@881c63bd87e38389154debd8331404ce7ca8a3ab # v4.1.4
       - name: Tag both architectures as one image, and sign it
         env:
           VERSION: ${{ github.ref_name }}
@@ -284,7 +284,7 @@ jobs:
           cmp web-ubuntu-24.04/thencloud-web-*.json web-ubuntu-22.04/thencloud-web-*.json
           cmp web-ubuntu-24.04/thencloud-web-*.tar.gz web-ubuntu-22.04/thencloud-web-*.tar.gz
           sha256sum web-ubuntu-24.04/thencloud-web-*
-      - uses: sigstore/cosign-installer@6f9f17788090df1f26f669e9d70d6ae9567deba6 # v4.1.2
+      - uses: sigstore/cosign-installer@881c63bd87e38389154debd8331404ce7ca8a3ab # v4.1.4
         if: github.ref_type == 'tag'
       # Keyless: a short-lived certificate from Sigstore's Fulcio naming this
       # workflow and tag, the signature logged in Rekor, all in a
