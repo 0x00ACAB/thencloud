@@ -195,11 +195,11 @@
           "enc_content_key": {
             "oneOf": [
               {
-                "type": "null"
-              },
-              {
                 "$ref": "#/components/schemas/B64",
                 "description": "The file's content key re-wrapped under the new node key, so the\nkey the visitor chose stops mattering. Requires `enc_metadata`."
+              },
+              {
+                "type": "null"
               }
             ]
           },
@@ -210,21 +210,21 @@
           "enc_metadata": {
             "oneOf": [
               {
-                "type": "null"
-              },
-              {
                 "$ref": "#/components/schemas/B64",
                 "description": "The metadata under the new key (with a new name, if the dropped one\nis taken), and the name tag."
+              },
+              {
+                "type": "null"
               }
             ]
           },
           "name_tag": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/B64"
               },
               {
-                "$ref": "#/components/schemas/B64"
+                "type": "null"
               }
             ]
           }
@@ -393,11 +393,11 @@
           "turnstile": {
             "oneOf": [
               {
-                "type": "null"
-              },
-              {
                 "$ref": "#/components/schemas/TurnstileOptions",
                 "description": "Set when this server asks for a Cloudflare Turnstile check."
+              },
+              {
+                "type": "null"
               }
             ]
           }
@@ -598,11 +598,11 @@
           "name_tag": {
             "oneOf": [
               {
-                "type": "null"
-              },
-              {
                 "$ref": "#/components/schemas/B64",
                 "description": "`name_tag(parent key, name)`: lets the server refuse a duplicate name."
+              },
+              {
+                "type": "null"
               }
             ]
           },
@@ -636,21 +636,21 @@
           "enc_link_key": {
             "oneOf": [
               {
-                "type": "null"
-              },
-              {
                 "$ref": "#/components/schemas/B64",
                 "description": "With a password (except upload-only links): the node key wrapped\nunder the link's KEK (`wrap_link_key`), handed to visitors who give\nthe password, and the link's secret under the node key\n(`encrypt_link_secret`) so the owner can show the link again."
+              },
+              {
+                "type": "null"
               }
             ]
           },
           "enc_link_secret": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/B64"
               },
               {
-                "$ref": "#/components/schemas/B64"
+                "type": "null"
               }
             ]
           },
@@ -676,11 +676,11 @@
           "password_auth": {
             "oneOf": [
               {
-                "type": "null"
-              },
-              {
                 "$ref": "#/components/schemas/B64",
                 "description": "For a link with a password: the auth key from\n`derive_link_password_keys`. The password itself never reaches the\nserver."
+              },
+              {
+                "type": "null"
               }
             ]
           },
@@ -739,11 +739,11 @@
           "enc_key": {
             "oneOf": [
               {
-                "type": "null"
-              },
-              {
                 "$ref": "#/components/schemas/B64",
                 "description": "Required for a new file."
+              },
+              {
+                "type": "null"
               }
             ]
           },
@@ -761,11 +761,11 @@
           "name_tag": {
             "oneOf": [
               {
-                "type": "null"
-              },
-              {
                 "$ref": "#/components/schemas/B64",
                 "description": "For a new file: its name tag (see `name_tag`)."
+              },
+              {
+                "type": "null"
               }
             ]
           },
@@ -1010,20 +1010,20 @@
           "enc_metadata": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/B64"
               },
               {
-                "$ref": "#/components/schemas/B64"
+                "type": "null"
               }
             ]
           },
           "name_tag": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/B64"
               },
               {
-                "$ref": "#/components/schemas/B64"
+                "type": "null"
               }
             ]
           }
@@ -1055,10 +1055,10 @@
           "owner_pq_public_key": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/B64"
               },
               {
-                "$ref": "#/components/schemas/B64"
+                "type": "null"
               }
             ]
           },
@@ -1157,10 +1157,10 @@
           "enc_pq_private_key": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/B64"
               },
               {
-                "$ref": "#/components/schemas/B64"
+                "type": "null"
               }
             ]
           },
@@ -1176,11 +1176,11 @@
           "pq_public_key": {
             "oneOf": [
               {
-                "type": "null"
-              },
-              {
                 "$ref": "#/components/schemas/B64",
                 "description": "Absent for accounts made before post-quantum keys."
+              },
+              {
+                "type": "null"
               }
             ]
           },
@@ -1210,11 +1210,11 @@
           "enc_link_secret": {
             "oneOf": [
               {
-                "type": "null"
-              },
-              {
                 "$ref": "#/components/schemas/B64",
                 "description": "For a link with a password: its secret, sealed under the node key."
+              },
+              {
+                "type": "null"
               }
             ]
           },
@@ -1457,30 +1457,30 @@
           "data": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/B64"
               },
               {
-                "$ref": "#/components/schemas/B64"
+                "type": "null"
               }
             ]
           },
           "details": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/B64"
               },
               {
-                "$ref": "#/components/schemas/B64"
+                "type": "null"
               }
             ]
           },
           "enc_key": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/B64"
               },
               {
-                "$ref": "#/components/schemas/B64"
+                "type": "null"
               }
             ]
           },
@@ -1494,10 +1494,10 @@
           "name": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/B64"
               },
               {
-                "$ref": "#/components/schemas/B64"
+                "type": "null"
               }
             ]
           }
@@ -1608,10 +1608,10 @@
           "version": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/VersionInfo"
               },
               {
-                "$ref": "#/components/schemas/VersionInfo"
+                "type": "null"
               }
             ]
           }
@@ -1669,10 +1669,10 @@
           "share": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/ShareKey"
               },
               {
-                "$ref": "#/components/schemas/ShareKey"
+                "type": "null"
               }
             ]
           }
@@ -1810,10 +1810,10 @@
           "user_handle": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/B64"
               },
               {
-                "$ref": "#/components/schemas/B64"
+                "type": "null"
               }
             ]
           }
@@ -1991,11 +1991,11 @@
           "data": {
             "oneOf": [
               {
-                "type": "null"
-              },
-              {
                 "$ref": "#/components/schemas/B64",
                 "description": "None until the client first saves something."
+              },
+              {
+                "type": "null"
               }
             ]
           },
@@ -2014,11 +2014,11 @@
           "enc_link_key": {
             "oneOf": [
               {
-                "type": "null"
-              },
-              {
                 "$ref": "#/components/schemas/B64",
                 "description": "For a link with a password, once it's given: the node key wrapped\nunder the link's KEK, which needs the password and the secret after\n`#` to open."
+              },
+              {
+                "type": "null"
               }
             ]
           },
@@ -2045,11 +2045,11 @@
           "node": {
             "oneOf": [
               {
-                "type": "null"
-              },
-              {
                 "$ref": "#/components/schemas/Node",
                 "description": "Absent for upload-only links."
+              },
+              {
+                "type": "null"
               }
             ]
           },
@@ -2063,11 +2063,11 @@
           "owner_pq_public_key": {
             "oneOf": [
               {
-                "type": "null"
-              },
-              {
                 "$ref": "#/components/schemas/B64",
                 "description": "The owner's ML-KEM key, for upload-only links whose `#` part names\nits hash. Checked against it, so the server can't swap it."
+              },
+              {
+                "type": "null"
               }
             ]
           },
@@ -2194,11 +2194,11 @@
           "enc_master_key": {
             "oneOf": [
               {
-                "type": "null"
-              },
-              {
                 "$ref": "#/components/schemas/B64",
                 "description": "The master key wrapped under a key from the passkey's PRF output (see\n`wrap_master_key_passkey`), when the authenticator supports PRF."
+              },
+              {
+                "type": "null"
               }
             ]
           },
@@ -2235,10 +2235,10 @@
           "enc_pq_private_key": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/B64"
               },
               {
-                "$ref": "#/components/schemas/B64"
+                "type": "null"
               }
             ]
           },
@@ -2261,11 +2261,11 @@
           "pq_public_key": {
             "oneOf": [
               {
-                "type": "null"
-              },
-              {
                 "$ref": "#/components/schemas/B64",
                 "description": "The ML-KEM-768 public key and its seed wrapped under the master key."
+              },
+              {
+                "type": "null"
               }
             ]
           },
@@ -2342,31 +2342,31 @@
           "enc_key": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/B64"
               },
               {
-                "$ref": "#/components/schemas/B64"
+                "type": "null"
               }
             ]
           },
           "enc_metadata": {
             "oneOf": [
               {
-                "type": "null"
-              },
-              {
                 "$ref": "#/components/schemas/B64",
                 "description": "A new name (when the old one is taken) and its tag."
+              },
+              {
+                "type": "null"
               }
             ]
           },
           "name_tag": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/B64"
               },
               {
-                "$ref": "#/components/schemas/B64"
+                "type": "null"
               }
             ]
           },
@@ -2404,11 +2404,11 @@
           "passkey": {
             "oneOf": [
               {
-                "type": "null"
-              },
-              {
                 "$ref": "#/components/schemas/PasskeyRequest",
                 "description": "Set when the account has passkeys."
+              },
+              {
+                "type": "null"
               }
             ]
           },
@@ -2433,10 +2433,10 @@
           "passkey": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/PasskeyAssertion"
               },
               {
-                "$ref": "#/components/schemas/PasskeyAssertion"
+                "type": "null"
               }
             ]
           },
@@ -2533,22 +2533,22 @@
           "data": {
             "oneOf": [
               {
-                "type": "null"
-              },
-              {
                 "$ref": "#/components/schemas/B64",
                 "description": "The picture, encrypted under the avatar key."
+              },
+              {
+                "type": "null"
               }
             ]
           },
           "details": {
             "oneOf": [
               {
-                "type": "null"
-              },
-              {
                 "$ref": "#/components/schemas/B64",
                 "description": "Pronouns and grammatical gender, under the same key (`encrypt_person_details`)."
+              },
+              {
+                "type": "null"
               }
             ]
           },
@@ -2559,11 +2559,11 @@
           "name": {
             "oneOf": [
               {
-                "type": "null"
-              },
-              {
                 "$ref": "#/components/schemas/B64",
                 "description": "The display name, encrypted under the same key (`encrypt_display_name`)."
+              },
+              {
+                "type": "null"
               }
             ]
           }
@@ -2964,21 +2964,21 @@
           "enc_key": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/B64"
               },
               {
-                "$ref": "#/components/schemas/B64"
+                "type": "null"
               }
             ]
           },
           "enc_metadata": {
             "oneOf": [
               {
-                "type": "null"
-              },
-              {
                 "$ref": "#/components/schemas/B64",
                 "description": "Re-encrypted metadata (rename)."
+              },
+              {
+                "type": "null"
               }
             ]
           },
@@ -2993,11 +2993,11 @@
           "name_tag": {
             "oneOf": [
               {
-                "type": "null"
-              },
-              {
                 "$ref": "#/components/schemas/B64",
                 "description": "The name tag for the new name or parent. Renaming or moving without\none leaves the node untagged."
+              },
+              {
+                "type": "null"
               }
             ]
           },
@@ -3016,10 +3016,10 @@
           "downloader": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/DownloaderAccess"
               },
               {
-                "$ref": "#/components/schemas/DownloaderAccess"
+                "type": "null"
               }
             ]
           },
@@ -3032,10 +3032,10 @@
           "registration": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/Registration"
               },
               {
-                "$ref": "#/components/schemas/Registration"
+                "type": "null"
               }
             ]
           }
@@ -3131,30 +3131,30 @@
           "data": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/B64"
               },
               {
-                "$ref": "#/components/schemas/B64"
+                "type": "null"
               }
             ]
           },
           "details": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/B64"
               },
               {
-                "$ref": "#/components/schemas/B64"
+                "type": "null"
               }
             ]
           },
           "name": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/B64"
               },
               {
-                "$ref": "#/components/schemas/B64"
+                "type": "null"
               }
             ]
           },
@@ -3177,11 +3177,11 @@
           "pq_public_key": {
             "oneOf": [
               {
-                "type": "null"
-              },
-              {
                 "$ref": "#/components/schemas/B64",
                 "description": "Their ML-KEM-768 key, if they have one: seal to both."
+              },
+              {
+                "type": "null"
               }
             ]
           },
@@ -3240,10 +3240,10 @@
           "audio": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/VideoOption"
               },
               {
-                "$ref": "#/components/schemas/VideoOption"
+                "type": "null"
               }
             ]
           },
@@ -3284,11 +3284,11 @@
           "video": {
             "oneOf": [
               {
-                "type": "null"
-              },
-              {
                 "$ref": "#/components/schemas/VideoOption",
                 "description": "File extension and approximate size of the video (with sound) and\naudio-only downloads, when the site offers them as one file."
+              },
+              {
+                "type": "null"
               }
             ]
           }
@@ -3311,21 +3311,21 @@
           "kind": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/VideoKind"
               },
               {
-                "$ref": "#/components/schemas/VideoKind"
+                "type": "null"
               }
             ]
           },
           "quality": {
             "oneOf": [
               {
-                "type": "null"
-              },
-              {
                 "$ref": "#/components/schemas/VideoQuality",
                 "description": "Defaults to 1080p."
+              },
+              {
+                "type": "null"
               }
             ]
           },
@@ -3355,11 +3355,11 @@
           "quality": {
             "oneOf": [
               {
-                "type": "null"
-              },
-              {
                 "$ref": "#/components/schemas/VideoQuality",
                 "description": "The quality to ask for to get this, for video."
+              },
+              {
+                "type": "null"
               }
             ]
           },
