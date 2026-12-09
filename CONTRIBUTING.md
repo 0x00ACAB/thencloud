@@ -27,7 +27,7 @@ cd web && npm run check                  # zero warnings
 
 CI runs the same checks. Keep pull requests focused, and describe what the server can see if your change touches the API.
 
-The web UI follows a deliberate style (neutral palette, restrained accent, no CDN, strict CSP); see "Web UI direction" in [CLAUDE.md](CLAUDE.md).
+The web UI follows a deliberate style (neutral palette, restrained accent, no CDN, strict CSP). Match what is already there: zinc neutrals, the `#3B47F9` accent only on primary buttons, focus rings, links and selection, 1px borders, and colours from the tokens in `web/src/app.css`.
 
 ## Roadmap
 

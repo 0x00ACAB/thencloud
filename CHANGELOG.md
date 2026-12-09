@@ -2,7 +2,7 @@
 
 Each release's section here is also its release notes on GitHub. From 1.0 on,
 everything an earlier release wrote keeps working: databases, files, links and
-the apps (see "Keeping existing data working" in CLAUDE.md).
+the apps.
 
 ## v1.2.0 (2026-10-15)
 
