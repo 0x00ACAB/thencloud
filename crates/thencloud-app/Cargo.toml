@@ -4,7 +4,7 @@ description = "thencloud for Linux, Windows and Android: the web client, bundled
 version = "1.2.0"
 edition = "2024"
 license = "AGPL-3.0-or-later"
-repository = "https://github.com/0x00ACAB/thencloud"
+repository = "https://codeberg.org/kaiii/thencloud"
 publish = false
 
 # Not in the workspace: Tauri needs WebKitGTK (or the Android NDK) to build,

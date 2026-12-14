@@ -7,7 +7,7 @@ exclude = ["fuzz", "crates/thencloud-app"]
 version = "1.2.0"
 edition = "2024"
 license = "AGPL-3.0-or-later"
-repository = "https://github.com/0x00ACAB/thencloud"
+repository = "https://codeberg.org/kaiii/thencloud"
 publish = false
 
 [workspace.dependencies]
