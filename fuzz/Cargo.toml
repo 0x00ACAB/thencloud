@@ -19,7 +19,6 @@ thencloud-server = { path = "../crates/thencloud-server" }
 thencloud-cli = { path = "../crates/thencloud-cli" }
 serde = "1"
 serde_json = "1"
-ciborium = "0.2"
 
 [[bin]]
 name = "crypto-decode"

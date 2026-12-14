@@ -2375,7 +2375,6 @@ dependencies = [
  "aws-lc-rs",
  "log",
  "once_cell",
- "ring",
  "rustls-pki-types",
  "rustls-webpki",
  "subtle",
@@ -2978,7 +2977,6 @@ dependencies = [
 name = "thencloud-fuzz"
 version = "0.0.0"
 dependencies = [
- "ciborium",
  "libfuzzer-sys",
  "serde",
  "serde_json",
