@@ -24,6 +24,11 @@ RUN curl -sSf https://sh.rustup.rs | sh -s -- -y --profile minimal \
  && cargo install wasm-pack --version 0.15.0 --locked
 WORKDIR /thencloud
 COPY Cargo.toml Cargo.lock ./
+# wasm-bindgen at the version in Cargo.lock, built here: wasm-pack would
+# otherwise download a prebuilt one, which needs a newer glibc than
+# bookworm's on arm64. wasm-pack uses this one when the versions match.
+RUN cargo install wasm-bindgen-cli --locked --version \
+      "$(sed -n '/^name = "wasm-bindgen"$/{n;s/^version = "\(.*\)"$/\1/p}' Cargo.lock)"
 COPY .cargo .cargo
 COPY crates crates
 COPY web web
