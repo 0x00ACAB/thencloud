@@ -5,6 +5,11 @@
 	# would record who fetched which public link.
 	# HSTS: once a browser has been here, it only comes back over HTTPS, so
 	# nobody on the network can hand it a different web client over HTTP.
+	# TLS 1.3 only. Caddy prefers the hybrid X25519MLKEM768 key exchange,
+	# so recorded traffic can't be decrypted later with a quantum computer.
+	tls {
+		protocols tls1.3
+	}
 	header Strict-Transport-Security "max-age=63072000; includeSubDomains"
 	reverse_proxy thencloud:8080
 }
