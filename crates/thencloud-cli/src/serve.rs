@@ -444,6 +444,9 @@ impl DavMetaData for Meta {
     fn is_dir(&self) -> bool {
         self.folder
     }
+    fn is_symlink(&self) -> bool {
+        false
+    }
     fn etag(&self) -> Option<String> {
         self.tag.clone()
     }
@@ -926,6 +929,11 @@ impl DavFileSystem for CloudDav {
             let s: FsStream<Box<dyn DavDirEntry>> = Box::pin(stream::iter(kids));
             Ok(s)
         })
+    }
+
+    // There are no symlinks in thencloud.
+    fn symlink_metadata<'a>(&'a self, path: &'a DavPath) -> FsFuture<'a, Box<dyn DavMetaData>> {
+        self.metadata(path)
     }
 
     fn metadata<'a>(&'a self, path: &'a DavPath) -> FsFuture<'a, Box<dyn DavMetaData>> {

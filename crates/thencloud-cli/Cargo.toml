@@ -23,7 +23,7 @@ x509-cert = { version = "0.3", default-features = false, features = ["std"] }
 ring = "0.17"
 clap = { version = "4", features = ["derive", "env"] }
 tempfile = "3"
-dav-server = { version = "0.11", default-features = false }
+dav-server = { version = "0.12", default-features = false }
 hyper = { version = "1", features = ["server", "http1"] }
 hyper-util = { version = "0.1", features = ["tokio"] }
 tokio = { version = "1", features = ["rt-multi-thread", "net"] }
@@ -35,7 +35,7 @@ percent-encoding = "2"
 base64.workspace = true
 
 [target.'cfg(target_os = "linux")'.dependencies]
-fuser = "0.18"
+fuser = "0.20"
 libc = "0.2"
 
 [dev-dependencies]

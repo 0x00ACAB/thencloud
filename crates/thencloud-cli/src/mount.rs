@@ -870,7 +870,7 @@ impl Filesystem for CloudFs {
         Ok(())
     }
 
-    fn destroy(&mut self) {
+    fn destroy(&self) {
         let dirty: Vec<u64> = self
             .lock()
             .buffers
@@ -921,6 +921,7 @@ impl Filesystem for CloudFs {
         _chgtime: Option<SystemTime>,
         _bkuptime: Option<SystemTime>,
         _flags: Option<fuser::BsdFileFlags>,
+        _kill_suid_gid: bool,
         reply: ReplyAttr,
     ) {
         let ino = ino.0;
@@ -978,6 +979,7 @@ impl Filesystem for CloudFs {
         name: &OsStr,
         _mode: u32,
         _umask: u32,
+        _owner: fuser::Owner,
         reply: ReplyEntry,
     ) {
         let res = (|| {
@@ -1021,6 +1023,7 @@ impl Filesystem for CloudFs {
         newparent: INodeNo,
         newname: &OsStr,
         flags: RenameFlags,
+        _owner: Option<fuser::Owner>,
         reply: ReplyEmpty,
     ) {
         let res = (|| {
@@ -1042,7 +1045,14 @@ impl Filesystem for CloudFs {
         }
     }
 
-    fn open(&self, _req: &Request, ino: INodeNo, flags: OpenFlags, reply: ReplyOpen) {
+    fn open(
+        &self,
+        _req: &Request,
+        ino: INodeNo,
+        flags: OpenFlags,
+        _kill_suid_gid: bool,
+        reply: ReplyOpen,
+    ) {
         let res = (|| {
             let write = flags.acc_mode() != OpenAccMode::O_RDONLY;
             if write {
@@ -1081,6 +1091,8 @@ impl Filesystem for CloudFs {
         _mode: u32,
         _umask: u32,
         _flags: i32,
+        _kill_suid_gid: bool,
+        _owner: fuser::Owner,
         reply: ReplyCreate,
     ) {
         let res = (|| {
