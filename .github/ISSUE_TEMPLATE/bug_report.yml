@@ -5,7 +5,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Found a way for the server to learn a key, password, file name or contents? Please [report it privately](https://github.com/0x00ACAB/thencloud/security/advisories/new) instead.
+        Found a way for the server to learn a key, password, file name or contents? Please [report it privately](https://kkaii.xyz/.well-known/security.txt) instead.
 
         Don't paste public links: the part after `#` is the key.
   - type: textarea

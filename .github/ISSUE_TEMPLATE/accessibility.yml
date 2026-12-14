@@ -5,7 +5,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Thanks for telling us. You don't need to describe any disability or know which guideline is involved. See [ACCESSIBILITY.md](https://github.com/0x00ACAB/thencloud/blob/main/ACCESSIBILITY.md) for what happens next.
+        Thanks for telling us. You don't need to describe any disability or know which guideline is involved. See [ACCESSIBILITY.md](https://codeberg.org/kaiii/thencloud/src/branch/main/ACCESSIBILITY.md) for what happens next.
 
         Don't paste public links: the part after `#` is the key.
   - type: textarea

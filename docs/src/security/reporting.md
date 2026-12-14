@@ -1,6 +1,6 @@
 # Reporting a vulnerability
 
-Found a way for the server, or anyone else, to learn something it shouldn't? Please report it privately through [GitHub's private vulnerability reporting](https://github.com/0x00ACAB/thencloud/security/advisories/new), not a public issue.
+Found a way for the server, or anyone else, to learn something it shouldn't? Please email [security@kkaii.xyz](mailto:security@kkaii.xyz), encrypted to [this key](https://kkaii.xyz/pgp-pq.asc) if you can (see [security.txt](https://kkaii.xyz/.well-known/security.txt)), not a public issue. English or Polish is fine.
 
 Include:
 

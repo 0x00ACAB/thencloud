@@ -4,7 +4,7 @@ thencloud's promise is that the server never sees your keys, passwords, file nam
 
 ## Reporting
 
-Use [GitHub's private vulnerability reporting](https://github.com/0x00ACAB/thencloud/security/advisories/new). Please include:
+Email [security@kkaii.xyz](mailto:security@kkaii.xyz), encrypted to [this key](https://kkaii.xyz/pgp-pq.asc) if you can (see [security.txt](https://kkaii.xyz/.well-known/security.txt)). English or Polish is fine. Please include:
 - what an attacker can do, and from where (a malicious server, another user, someone with a public link, a web page);
 - steps or a proof of concept;
 - the commit you tested.

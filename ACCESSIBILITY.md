@@ -54,11 +54,10 @@ For changes to anything people see or use:
 ## Reporting accessibility issues
 
 Open an issue with the **Accessibility barrier** form:
-https://github.com/0x00ACAB/thencloud/issues/new?template=accessibility.yml
+https://codeberg.org/kaiii/thencloud/issues/new?template=.github%2FISSUE_TEMPLATE%2Faccessibility.yml
 
-If you can't use GitHub, or would rather not post in public, use the private
-report form (https://github.com/0x00ACAB/thencloud/security/advisories/new)
-and say it's about accessibility.
+If you can't use Codeberg, or would rather not post in public, email
+accessibility@kkaii.xyz.
 
 What helps us most:
 

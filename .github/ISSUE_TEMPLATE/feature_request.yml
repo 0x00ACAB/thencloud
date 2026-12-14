@@ -4,7 +4,7 @@ labels: [enhancement]
 body:
   - type: markdown
     attributes:
-      value: Check [MILESTONES.md](https://github.com/0x00ACAB/thencloud/blob/main/MILESTONES.md) and the open issues first; it may already be planned.
+      value: Check [MILESTONES.md](https://codeberg.org/kaiii/thencloud/src/branch/main/MILESTONES.md) and the open issues first; it may already be planned.
   - type: textarea
     id: problem
     attributes:
