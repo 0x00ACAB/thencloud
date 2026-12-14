@@ -4,9 +4,9 @@ Categories:
 License: AGPL-3.0-or-later
 AuthorName: 0x00ACAB
 WebSite: https://docs.kkaii.xyz/
-SourceCode: https://github.com/0x00ACAB/thencloud
-IssueTracker: https://github.com/0x00ACAB/thencloud/issues
-Changelog: https://github.com/0x00ACAB/thencloud/blob/main/CHANGELOG.md
+SourceCode: https://codeberg.org/kaiii/thencloud
+IssueTracker: https://codeberg.org/kaiii/thencloud/issues
+Changelog: https://codeberg.org/kaiii/thencloud/src/branch/main/CHANGELOG.md
 
 Name: thencloud
 Summary: End-to-end encrypted files, photos, music and notes

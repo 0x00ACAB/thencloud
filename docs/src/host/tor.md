@@ -1,6 +1,6 @@
 # Tor onion service
 
-Run thencloud behind a Tor onion service and the server never learns its users' IP addresses. [`deploy/onion/torrc`](https://github.com/0x00ACAB/thencloud/blob/main/deploy/onion/torrc) has the lines to add to Tor's configuration.
+Run thencloud behind a Tor onion service and the server never learns its users' IP addresses. [`deploy/onion/torrc`](https://codeberg.org/kaiii/thencloud/src/branch/main/deploy/onion/torrc) has the lines to add to Tor's configuration.
 
 ```sh
 thencloud-server --bind 127.0.0.1:8080 --limit-by-address false

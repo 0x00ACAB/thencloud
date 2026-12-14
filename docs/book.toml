@@ -11,8 +11,9 @@ create-missing = false
 
 [output.html]
 cname = "docs.kkaii.xyz"
-git-repository-url = "https://github.com/0x00ACAB/thencloud"
-edit-url-template = "https://github.com/0x00ACAB/thencloud/edit/main/docs/{path}"
+git-repository-url = "https://codeberg.org/kaiii/thencloud"
+git-repository-icon = "fas-code-branch"
+edit-url-template = "https://codeberg.org/kaiii/thencloud/_edit/main/docs/{path}"
 default-theme = "light"
 preferred-dark-theme = "navy"
 additional-css = ["theme/thencloud.css"]

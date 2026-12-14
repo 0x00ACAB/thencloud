@@ -1,6 +1,6 @@
 # Contributing
 
-Bug reports, reviews of the crypto and pull requests are all welcome on [GitHub](https://github.com/0x00ACAB/thencloud).
+Bug reports, reviews of the crypto and pull requests are all welcome on [Codeberg](https://codeberg.org/kaiii/thencloud).
 
 ## The one rule
 
@@ -44,7 +44,7 @@ CI runs the same checks. Keep pull requests focused, and describe what the serve
 
 ## Roadmap
 
-[MILESTONES.md](https://github.com/0x00ACAB/thencloud/blob/main/MILESTONES.md) is the roadmap, mirrored as GitHub milestones and issues labelled `roadmap`. Comment on an issue before starting something big.
+[MILESTONES.md](https://codeberg.org/kaiii/thencloud/src/branch/main/MILESTONES.md) is the roadmap, mirrored as GitHub milestones and issues labelled `roadmap`. Comment on an issue before starting something big.
 
 ## This site
 

@@ -20,7 +20,7 @@ cosign verify ghcr.io/0x00acab/thencloud:sha-<commit> \
 
 ### With Caddy and a certificate
 
-[`deploy/compose.yaml`](https://github.com/0x00ACAB/thencloud/blob/main/deploy/compose.yaml) runs thencloud behind [Caddy](https://caddyserver.com), which gets a TLS certificate for your domain:
+[`deploy/compose.yaml`](https://codeberg.org/kaiii/thencloud/src/branch/main/deploy/compose.yaml) runs thencloud behind [Caddy](https://caddyserver.com), which gets a TLS certificate for your domain:
 
 1. Point your domain's DNS at the machine, and open ports 80 and 443.
 2. Start it:
@@ -47,7 +47,7 @@ Run it under systemd or similar, behind a reverse proxy that terminates TLS. Tur
 You need a [rustup](https://rustup.rs) toolchain (`build.sh` adds the `wasm32-unknown-unknown` target), `wasm-pack` (`cargo install wasm-pack`) and Node.js 22 or newer.
 
 ```sh
-git clone https://github.com/0x00ACAB/thencloud && cd thencloud
+git clone https://codeberg.org/kaiii/thencloud && cd thencloud
 ./build.sh --release
 ./target/release/thencloud-server --bind 127.0.0.1:8080
 ```

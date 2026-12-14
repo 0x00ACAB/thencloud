@@ -36,4 +36,4 @@ The repo lists the APKs of the latest three releases, the same files that are on
 
 ## Building it yourself
 
-See [`crates/thencloud-app/README.md`](https://github.com/0x00ACAB/thencloud/blob/main/crates/thencloud-app/README.md).
+See [`crates/thencloud-app/README.md`](https://codeberg.org/kaiii/thencloud/src/branch/main/crates/thencloud-app/README.md).
